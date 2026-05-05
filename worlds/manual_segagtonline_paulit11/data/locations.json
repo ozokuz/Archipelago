@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Gathering Mode Time Survival Level 1",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Time Survival| AND |Gathering Mode - Level 1|"
+  },
+  {
+    "name": "Gathering Mode Time Survival Level 2",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Time Survival| AND |Gathering Mode - Level 2|"
+  },
+  {
+    "name": "Gathering Mode Time Survival Level 3",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Time Survival| AND |Gathering Mode - Level 3|"
+  },
+  {
+    "name": "Gathering Mode Time Survival Level 4",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Time Survival| AND |Gathering Mode - Level 4|"
+  },
+  {
+    "name": "Gathering Mode Time Survival Level 5",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Time Survival| AND |Gathering Mode - Level 5|"
+  },
+  {
+    "name": "Gathering Mode Technical Test Level 1",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": " |Gathering Mode - Technical Test| AND |Gathering Mode - Level 1|"
+  },
+  {
+    "name": "Gathering Mode Technical Test Level 2",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": " |Gathering Mode - Technical Test| AND |Gathering Mode - Level 2|"
+  },
+  {
+    "name": "Gathering Mode Technical Test Level 3",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": " |Gathering Mode - Technical Test| AND |Gathering Mode - Level 3|"
+  },
+  {
+    "name": "Gathering Mode Technical Test Level 4",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": " |Gathering Mode - Technical Test| AND |Gathering Mode - Level 4|"
+  },
+  {
+    "name": "Gathering Mode Technical Test Level 5",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": " |Gathering Mode - Technical Test| AND |Gathering Mode - Level 5|"
+  },
+  {
+    "name": "Gathering Mode Gymkhana Level 1",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Gymkhana| AND |Gathering Mode - Level 1|"
+  },
+  {
+    "name": "Gathering Mode Gymkhana Level 2",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Gymkhana| AND |Gathering Mode - Level 2|"
+  },
+  {
+    "name": "Gathering Mode Gymkhana Level 3",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Gymkhana| AND |Gathering Mode - Level 3|"
+  },
+  {
+    "name": "Gathering Mode Gymkhana Level 4",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Gymkhana| AND |Gathering Mode - Level 4|"
+  },
+  {
+    "name": "Gathering Mode Gymkhana Level 5",
+    "region": "No License",
+    "category": [
+      "Gathering Mode"
+    ],
+    "requires": "|Gathering Mode - Gymkhana| AND |Gathering Mode - Level 5|"
+  },
+  {
+    "name": "1-1",
+    "region": "No License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "1-2",
+    "region": "No License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "1-3",
+    "region": "No License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "2-1",
+    "category": [
+      "Official Race"
+    ],
+    "requires": [],
+    "region": "C-License"
+  },
+  {
+    "name": "2-2",
+    "category": [
+      "Official Race"
+    ],
+    "requires": [],
+    "region": "C-License"
+  },
+  {
+    "name": "2-3",
+    "category": [
+      "Official Race"
+    ],
+    "requires": [],
+    "region": "C-License"
+  },
+  {
+    "name": "3-1",
+    "region": "B-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "3-2",
+    "region": "B-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "3-3",
+    "region": "B-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "3-4",
+    "region": "B-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "4-1",
+    "region": "A-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "4-2",
+    "region": "A-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "4-3",
+    "region": "A-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "5-1",
+    "region": "S-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "5-2",
+    "region": "S-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "5-3",
+    "region": "S-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "5-4",
+    "region": "S-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "5-5",
+    "region": "S-License",
+    "category": [
+      "Official Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "6-1 (Victory)",
+    "region": "SS-License",
+    "victory": true,
+    "category": [
+      "Victory Condition"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sports Cup Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Sports Cup Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "American Muscle Cars Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(American)}"
+  },
+  {
+    "name": "American Muscle Cars Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(American)}"
+  },
+  {
+    "name": "Vintage Battle Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Vintage)}"
+  },
+  {
+    "name": "Vintage Battle Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Vintage)}"
+  },
+  {
+    "name": "One Make Race Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "One Make Race Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Amazing Race Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Amazing Race Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Drag Racing Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Drag Racing Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Speed Cup Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Speed Cup Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Circuit Battle Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Circuit Battle Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": []
+  },
+  {
+    "name": "Battle of 70's Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(70s)}"
+  },
+  {
+    "name": "Battle of 70's Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(70s)}"
+  },
+  {
+    "name": "Battle of 80's Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(80s)}"
+  },
+  {
+    "name": "Battle of 80's Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(80s)}"
+  },
+  {
+    "name": "Battle of 90's Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(90s)}"
+  },
+  {
+    "name": "Battle of 90's Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(90s)}"
+  },
+  {
+    "name": "Hot Hatch Event Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(HotHatch)}"
+  },
+  {
+    "name": "Hot Hatch Event Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(HotHatch)}"
+  },
+  {
+    "name": "Super Car Event Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(SuperCar)}"
+  },
+  {
+    "name": "Super Car Event Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(SuperCar)}"
+  },
+  {
+    "name": "Touring Car Race Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Touring)}"
+  },
+  {
+    "name": "Touring Car Race Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Touring)}"
+  },
+  {
+    "name": "Winding Road Race Win",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Winding)}"
+  },
+  {
+    "name": "Winding Road Race Special",
+    "region": "No License",
+    "category": [
+      "Event Race"
+    ],
+    "requires": "{SgtoAnyObtainableCategoryCar(Winding)}"
+  }
+]

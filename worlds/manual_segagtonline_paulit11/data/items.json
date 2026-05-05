@@ -1,0 +1,2212 @@
+[
+  {
+    "count": "3",
+    "name": "Progressive Muffler",
+    "category": [
+      "Car Parts",
+      "Acceleration Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Port Polish",
+    "category": [
+      "Car Parts",
+      "Speed Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "4",
+    "name": "Progressive Weight Reduction",
+    "category": [
+      "Car Parts",
+      "Handling Upgrade",
+      "Acceleration Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "2",
+    "name": "Progressive Tuned ROM",
+    "category": [
+      "Car Parts",
+      "Acceleration Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "2",
+    "name": "Progressive NA Tune",
+    "category": [
+      "Car Parts",
+      "Speed Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "5",
+    "name": "Progressive Turbo -> Turbine",
+    "category": [
+      "Car Parts",
+      "Speed Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "5",
+    "name": "Progressive Suspension",
+    "category": [
+      "Car Parts",
+      "Handling Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "2",
+    "name": "Progressive Brakes",
+    "category": [
+      "Car Parts",
+      "Handling Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "4",
+    "name": "Progressive Tires",
+    "category": [
+      "Car Parts",
+      "Handling Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "4",
+    "name": "Progressive Intercooler",
+    "category": [
+      "Car Parts",
+      "Acceleration Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "3",
+    "name": "Progressive LSD",
+    "category": [
+      "Car Parts",
+      "Filler Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Stabilizer",
+    "category": [
+      "Car Parts",
+      "Filler Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": 1,
+    "name": "Flywheel",
+    "category": [
+      "Car Parts",
+      "Filler Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "1",
+    "name": "Close-Mission",
+    "category": [
+      "Car Parts",
+      "Acceleration Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "1",
+    "name": "High Gear Kit",
+    "category": [
+      "Car Parts",
+      "Speed Upgrade"
+    ],
+    "useful": true
+  },
+  {
+    "count": "5",
+    "name": "Progressive License",
+    "category": [
+      "Licenses"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Time Survival",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Technical Test",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Gymkhana",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Level 1",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Level 2",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Level 3",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Level 4",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Gathering Mode - Level 5",
+    "category": [
+      "Gathering Unlocks"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Ford Mustang GT",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Ford Mustang GT390",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "4-2",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Ford GT Concept",
+    "category": [
+      "Cars",
+      "Class A",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "S-License",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Ford GT",
+    "category": [
+      "Cars",
+      "Class A",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "5-5",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Ford Mustang Mach 1",
+    "category": [
+      "Cars",
+      "Class E",
+      "American Cars",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Corvette Z06",
+    "category": [
+      "Cars",
+      "Class B",
+      "American Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Corvette Stingray",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "A-License",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Camaro SS",
+    "category": [
+      "Cars",
+      "Class C",
+      "American Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Camaro Z28 '73",
+    "category": [
+      "Cars",
+      "Class C",
+      "American Cars",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Chevelle",
+    "category": [
+      "Cars",
+      "Class C",
+      "American Cars",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Drag Racing Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Chevrolet Corvette Stingray '63?",
+    "category": [
+      "Cars",
+      "Class C",
+      "American Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Dodge Charger",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Drag Racing Win",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline V-Spec II R34",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline V-Spec I R33",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline V-Spec II R32",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline RS",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline 2000 GT-R",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "B-License",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline GT-R KPGC10",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Nissan 350Z",
+    "category": [
+      "Cars",
+      "Class C"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Z32",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan 240Z",
+    "category": [
+      "Cars",
+      "Class D",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan 240ZG",
+    "category": [
+      "Cars",
+      "Class D",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan MID4",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Battle of 80's Win",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Z432R",
+    "category": [
+      "Cars",
+      "Class D",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "C-License",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Z Racing Edition",
+    "category": [
+      "Cars",
+      "Class A",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "5-2",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Skyline GT-R Racing",
+    "category": [
+      "Cars",
+      "Class C",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "3-1",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan 180 SX",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Bluebird SSS",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Silvia K's",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Nissan Fairlady Z 300ZX",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Supra RZ",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Supra 2.5GT",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Supra 2800GT",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Battle of 80's Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica 2000GT",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Toyota 2000GT",
+    "category": [
+      "Cars",
+      "Class E",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Super Car Event Win",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica SS-II",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica GT-Four",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica 1600GT",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Trueno GT Apex",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Toyota Levin TE27",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Toyota Sports 800",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Toyota MR2 SW20",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota MR2 AW11",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica Racing",
+    "category": [
+      "Cars",
+      "Class C",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Battle of 70's Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Toyota Celica GT-Four RC",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda NSX Type-R '02",
+    "category": [
+      "Cars",
+      "Class C",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda NSX Type-R '92",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda NSX Type-S",
+    "category": [
+      "Cars",
+      "Class C"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda NSX Type-S Zero",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Integra Type R '01",
+    "category": [
+      "Cars",
+      "Class D",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Integra Type R '96",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Civic Type R '02",
+    "category": [
+      "Cars",
+      "Class D",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Civic Type R '98",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda S2000",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda S600",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Beat",
+    "category": [
+      "Cars",
+      "Class E",
+      "90's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda City Turbo II Bulldog",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Honda Ballade Sports CR-X",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution VII",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution VI T.M.E",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution VI",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution V",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution IV",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution III",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution II",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer Evolution",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Lancer GSR IC Turbo",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Starion GSR-VR",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Eclipse GTS",
+    "category": [
+      "Cars",
+      "Class D"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mitsubishi Eclipse",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda RX-7 Type RS '01",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda RX-7 Type RZ '01",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda RX-7 Type RS '97",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda RX-7 Type RZ '96",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Battle of 90's Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Efini RX-7 '91",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Savannah RX-7",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Savannah RX-7 GT Turbo",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Savannah RX-3",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Miata '01",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Mazda Miata '89",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Mazda Savannah RX-3 Racing",
+    "category": [
+      "Cars",
+      "Class C",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "3-4",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda Cosmo Sport",
+    "category": [
+      "Cars",
+      "Class E"
+    ],
+    "useful": true,
+    "sgto_reward_location": "1-2",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda AZ-1",
+    "category": [
+      "Cars",
+      "Class E",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mazda RX-8",
+    "category": [
+      "Cars",
+      "Class D",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX STi '01",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti V",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti VI",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti IV",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti III",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti II",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX Sti '94",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Alcyone SVX",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Alcyone",
+    "category": [
+      "Cars",
+      "Class E",
+      "80's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza 22B",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "5-3",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Subaru Impreza WRX STi '03",
+    "category": [
+      "Cars",
+      "Class C",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-5",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Acura NSX '97",
+    "category": [
+      "Cars",
+      "Class C",
+      "90's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Acura NSX '03",
+    "category": [
+      "Cars",
+      "Class C",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-5",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Acura RSX Type-S A-spec",
+    "category": [
+      "Cars",
+      "Class D",
+      "Hot Hatch Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lexus SC 430",
+    "category": [
+      "Cars",
+      "Class D"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lexus IS-300 5-Speed",
+    "category": [
+      "Cars",
+      "Class D",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo 147",
+    "category": [
+      "Cars",
+      "Class E",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo 145",
+    "category": [
+      "Cars",
+      "Class E",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo 156",
+    "category": [
+      "Cars",
+      "Class E",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo 155",
+    "category": [
+      "Cars",
+      "Class E",
+      "90's Cars",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo Giulia Sprint GTA",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo Gtv",
+    "category": [
+      "Cars",
+      "Class D"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-5",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo S.Z",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo Tipo B P3",
+    "category": [
+      "Cars",
+      "Class C",
+      "Vintage Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-1",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo 147 GTA",
+    "category": [
+      "Cars",
+      "Class D",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Alfa Romeo Tipo 33/2",
+    "category": [
+      "Cars",
+      "Class B",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "4-1",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Audi TT Coupe",
+    "category": [
+      "Cars",
+      "Class D",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Audi S3 Quattro",
+    "category": [
+      "Cars",
+      "Class D",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Renault 5Turbo II",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Group B",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Renault A110",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Renault Clio Sport",
+    "category": [
+      "Cars",
+      "Class D",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Hot Hatch Event Win",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mercedes-Benz CLK 430 Coupe",
+    "category": [
+      "Cars",
+      "Class D",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mercedes-Benz E500",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mercedes-Benz 190E",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mercedes-Benz 300SL",
+    "category": [
+      "Cars",
+      "Class D",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "3-2",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Mercedes-Benz W25 Silver Arrow",
+    "category": [
+      "Cars",
+      "Class B",
+      "Vintage Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Peugeot 406",
+    "category": [
+      "Cars",
+      "Class E",
+      "Touring Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Peugeot 307",
+    "category": [
+      "Cars",
+      "Class E",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Peugeot 206",
+    "category": [
+      "Cars",
+      "Class E",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Peugeot 205",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Group B",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Hot Hatch Event Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Fiat Punto HGT",
+    "category": [
+      "Cars",
+      "Class E",
+      "Hot Hatch Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Fiat Barchetta",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Fiat Coupe 20V Turbo",
+    "category": [
+      "Cars",
+      "Class D",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Fiat 1000TCR Berlina Corsa",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "2-1",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Fiat Abarth 131 Rally",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "2-3",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Fiat X1/9",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-3",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Jaguar E-Type",
+    "category": [
+      "Cars",
+      "Class D",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Jaguar D-Type",
+    "category": [
+      "Cars",
+      "Class D"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Jaguar Mark 2",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Battle of 70's Win",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Elan Sr.1",
+    "category": [
+      "Cars",
+      "Class E",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Elise Type 72",
+    "category": [
+      "Cars",
+      "Class D"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Exige",
+    "category": [
+      "Cars",
+      "Class C"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Esprit '02",
+    "category": [
+      "Cars",
+      "Class B",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Esprit '77",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Super Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "Super Car Event Special",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Lotus Europa Special",
+    "category": [
+      "Cars",
+      "Class E",
+      "70's Cars",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": true
+  },
+  {
+    "count": 1,
+    "name": "Caterham Superseven",
+    "category": [
+      "Cars",
+      "Class A"
+    ],
+    "useful": true,
+    "sgto_reward_location": "5-4",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Dome Zero",
+    "category": [
+      "Cars",
+      "Class D",
+      "70's Cars",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "3-3",
+    "sgto_purchase_at": "",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Bugatti Type 59",
+    "category": [
+      "Cars",
+      "Class C",
+      "Vintage Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "DeTomaso Pantera GTS",
+    "category": [
+      "Cars",
+      "Class D",
+      "80's Cars",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-5",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Plymouth Cuda",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-5",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Pontiac Firebird TransAm",
+    "category": [
+      "Cars",
+      "Class D",
+      "American Cars",
+      "70's Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TS-4",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Suzuki Cappuccino",
+    "category": [
+      "Cars",
+      "Class E",
+      "90's Cars",
+      "Winding Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering GY-2",
+    "sgto_starting_car": false
+  },
+  {
+    "count": 1,
+    "name": "Vemac RD350",
+    "category": [
+      "Cars",
+      "Class A",
+      "Super Cars"
+    ],
+    "useful": true,
+    "sgto_reward_location": "",
+    "sgto_purchase_at": "Gathering TT-5",
+    "sgto_starting_car": false
+  }
+]

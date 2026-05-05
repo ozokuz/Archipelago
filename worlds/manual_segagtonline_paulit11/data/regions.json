@@ -1,0 +1,37 @@
+{
+  "No License": {
+    "starting": true,
+    "connects_to": [
+      "C-License"
+    ],
+    "requires": []
+  },
+  "C-License": {
+    "connects_to": [
+      "B-License"
+    ],
+    "requires": "|Progressive License:1| AND |@Acceleration Upgrade:1|"
+  },
+  "B-License": {
+    "connects_to": [
+      "A-License"
+    ],
+    "requires": "|Progressive License:2| AND |@Acceleration Upgrade:2| AND |@Speed Upgrade:2|"
+  },
+  "A-License": {
+    "connects_to": [
+      "S-License"
+    ],
+    "requires": "|Progressive License:3| AND |@Acceleration Upgrade:3| AND |@Speed Upgrade:3|"
+  },
+  "S-License": {
+    "connects_to": [
+      "SS-License"
+    ],
+    "requires": "|Progressive License:4| AND |@Acceleration Upgrade:4| AND |@Speed Upgrade:4|"
+  },
+  "SS-License": {
+    "connects_to": [],
+    "requires": "|Progressive License:5| AND |@Acceleration Upgrade:5| AND |@Speed Upgrade:5|"
+  }
+}

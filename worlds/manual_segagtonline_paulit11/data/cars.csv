@@ -1,0 +1,148 @@
+Manufacturer;Car Name;Class;Race Types;Reward;Purchasable at;Starting Car
+Ford;Mustang GT;D;American;;;
+Ford;Mustang GT390;D;American;4-2;;
+Ford;GT Concept;A;Super Car;;S-License;
+Ford;GT;A;Super Car;5-5;;
+Ford;Mustang Mach 1;E;American:70's;;Gathering GY-4;
+Chevrolet;Corvette Z06;B;American:Winding;;;
+Chevrolet;Corvette Stingray;D;American:70's:Winding;;A-License;
+Chevrolet;Camaro SS;C;American:Winding;;;
+Chevrolet;Camaro Z28 '73;C;American:70's:Winding;;;
+Chevrolet;Chevelle;C;American:70's:Winding;Drag Race Special;;
+Chevrolet;Corvette Stingray '63?;C;American;;Gathering TS-3;
+Dodge;Charger;D;American:Winding;Drag Race Win;;
+Nissan;Skyline V-Spec II R34;C;Winding;;;
+Nissan;Skyline V-Spec I R33;C;90's:Winding;;;
+Nissan;Skyline V-Spec II R32;C;90's:Winding;;;
+Nissan;Skyline RS;D;80's:Winding;;;
+Nissan;Skyline 2000 GT-R;E;70's:Winding;;B-License;
+Nissan;Skyline GT-R KPGC10;E;70's:Winding;;;Yes
+Nissan;350Z;C;;;;
+Nissan;Z32;C;90's:Winding;;;
+Nissan;240Z;D;70's:Winding;;;
+Nissan;240ZG;D;70's:Winding;;;
+Nissan;MID4;D;80's:Winding;80's Win;;
+Nissan;Z432R;D;70's:Winding;;C-License;
+Nissan;Z Racing Edition;A;70's;5-2;;
+Nissan;Skyline GT-R Racing;C;70's:Winding;3-1;;
+Nissan;180 SX;D;90's:Winding;;Gathering GY-2;
+Nissan;Bluebird SSS;E;Winding;;Gathering GY-1;
+Nissan;Silvia K's;D;90's:Winding;;Gathering TS-1;
+Nissan;Fairlady Z 300ZX;D;80's:Winding;;Gathering TT-2;
+Toyota;Supra RZ;C;90's:Winding;;;
+Toyota;Supra 2.5GT;C;90's:Winding;;;
+Toyota;Supra 2800GT;E;80's:Winding;80's Special;;
+Toyota;Celica 2000GT;E;80's:Winding;;;Yes
+Toyota;2000GT;E;Super Car;Super Car Win;;
+Toyota;Celica SS-II;D;90's:Winding;;;
+Toyota;Celica GT-Four;D;90's:Winding;;;
+Toyota;Celica 1600GT;E;70's:Winding;;;
+Toyota;Trueno GT Apex;E;80's:Winding;;;Yes
+Toyota;Levin TE27;E;70's:Winding;;;Yes
+Toyota;Sports 800;E;Winding;;;Yes
+Toyota;MR2 SW20;C;90's:Winding;;;
+Toyota;MR2 AW11;D;80's:Winding;;;
+Toyota;Celica Racing;C;70's:Winding;70's Special;;
+Toyota;Celica GT-Four RC;D;90's:Winding;;Gathering TT-1;
+Honda;NSX Type-R '02;C;Super Car;;;
+Honda;NSX Type-R '92;C;90's:Super Car;;;
+Honda;NSX Type-S;C;;;;
+Honda;NSX Type-S Zero;C;90's;;;
+Honda;Integra Type R '01;D;Hot Hatch:Winding;;;
+Honda;Integra Type R '96;D;90's:Hot Hatch:Winding;;;
+Honda;Civic Type R '02;D;Hot Hatch:Winding;;;
+Honda;Civic Type R '98;D;90's:Hot Hatch:Winding;;;
+Honda;S2000;D;90's:Winding;;;
+Honda;S600;E;Winding;;;
+Honda;Beat;E;90's;;Gathering GY-1;
+Honda;City Turbo II Bulldog;E;80's;;Gathering TS-1;
+Honda;Ballade Sports CR-X;E;80's;;Gathering TS-2;
+Mitsubishi;Lancer Evolution VII;C;Winding;;;
+Mitsubishi;Lancer Evolution VI T.M.E;C;Winding;;;
+Mitsubishi;Lancer Evolution VI;C;90's:Winding;;;
+Mitsubishi;Lancer Evolution V;C;90's:Winding;;;
+Mitsubishi;Lancer Evolution IV;C;90's:Winding;;;
+Mitsubishi;Lancer Evolution III;C;90's:Winding;;;
+Mitsubishi;Lancer Evolution II;C;90's:Winding;;;
+Mitsubishi;Lancer Evolution;C;90's:Winding;;;
+Mitsubishi;Lancer GSR IC Turbo;D;80's:Winding;;;
+Mitsubishi;Starion GSR-VR;D;80's:Winding;;;
+Mitsubishi;Eclipse GTS;D;;;Gathering TT-4;
+Mitsubishi;Eclipse;D;90's;;Gathering TT-2;
+Mazda;RX-7 Type RS '01;C;Winding;;;
+Mazda;RX-7 Type RZ '01;C;Winding;;;
+Mazda;RX-7 Type RS '97;C;90's:Winding;;;
+Mazda;RX-7 Type RZ '96;C;90's:Winding;90's Special;;
+Mazda;Efini RX-7 '91;C;90's:Winding;;;
+Mazda;Savannah RX-7;D;90's:Winding;;;
+Mazda;Savannah RX-7 GT Turbo;D;80's:Winding;;;
+Mazda;Savannah RX-3;E;70's:Winding;;;
+Mazda;Miata '01;E;Winding;;;Yes
+Mazda;Miata '89;E;80's:Winding;;;Yes
+Mazda;Savannah RX-3 Racing;C;70's;3-4;;
+Mazda;Cosmo Sport;E;;1-2;;
+Mazda;AZ-1;E;90's:Winding;;Gathering GY-3;
+Mazda;RX-8;D;Winding;;Gathering TS-3;
+Subaru;Impreza WRX STi '01;C;Winding;;;
+Subaru;Impreza WRX Sti V;C;90's:Winding;;;
+Subaru;Impreza WRX Sti VI;C;90's:Winding;;;
+Subaru;Impreza WRX Sti IV;C;90's:Winding;;;
+Subaru;Impreza WRX Sti III;C;90's:Winding;;;
+Subaru;Impreza WRX Sti II;C;90's:Winding;;;
+Subaru;Impreza WRX Sti '94;C;90's:Winding;;;
+Subaru;Alcyone SVX;D;90's:Winding;;;
+Subaru;Alcyone;E;80's:Winding;;;Yes
+Subaru;Impreza 22B;C;90's:Winding;5-3;;
+Subaru;Impreza WRX STi '03;C;Winding;;Gathering TS-5;
+Acura;NSX '97;C;90's;;;
+Acura;NSX '03;C;Super Car;;Gathering TS-5;
+Acura;RSX Type-S A-spec;D;Hot Hatch;;Gathering TS-4;
+Lexus;SC 430;D;;;;
+Lexus;IS-300 5-Speed;D;Touring:Winding;;;
+Alfa Romeo;147;E;Hot Hatch:Winding;;;Yes
+Alfa Romeo;145;E;90's:Winding;;;Yes
+Alfa Romeo;156;E;Touring:Winding;;;Yes
+Alfa Romeo;155;E;90's:Touring:Winding;;;Yes
+Alfa Romeo;Giulia Sprint GTA;E;Winding;;;Yes
+Alfa Romeo;Gtv;D;;;Gathering GY-5;
+Alfa Romeo;S.Z;D;90's;;Gathering GY-3;
+Alfa Romeo;Tipo B P3;C;Vintage;;Gathering TT-1;
+Alfa Romeo;147 GTA;D;Winding;;Gathering TT-3;
+Alfa Romeo;Tipo 33/2;B;Super Car;4-1;;
+Audi;TT Coupe;D;Winding;;;
+Audi;S3 Quattro;D;Hot Hatch:Winding;;;
+Renault;5Turbo II;D;80's:Group B:Winding;;;
+Renault;A110;E;70's:Winding;;;Yes
+Renault;Clio Sport;D;Hot Hatch:Winding;Hot Hatch Win;;
+Mercedes-Benz;CLK 430 Coupe;D;Touring:Winding;;;
+Mercedes-Benz;E500;D;90's:Winding;;;
+Mercedes-Benz;190E;D;90's:Touring:Winding;;;
+Mercedes-Benz;300SL;D;Winding;3-2;;
+Mercedes-Benz;W25 Silver Arrow;B;Vintage;;Gathering TS-2;
+Peugeot;406;E;Touring:Winding;;;Yes
+Peugeot;307;E;Hot Hatch:Winding;;;Yes
+Peugeot;206;E;Hot Hatch:Winding;;;Yes
+Peugeot;205;D;80's:Group B:Winding;Hot Hatch Special;;
+Fiat;Punto HGT;E;Hot Hatch:Winding;;;Yes
+Fiat;Barchetta;E;Winding;;;Yes
+Fiat;Coupe 20V Turbo;D;90's:Winding;;;
+Fiat;1000TCR Berlina Corsa;E;Winding;2-1;;
+Fiat;Abarth 131 Rally;E;70's:Winding;2-3;;
+Fiat;X1/9;E;70's;;Gathering TT-3;
+Jaguar;E-Type;D;Winding;;;
+Jaguar;D-Type;D;;;Gathering TT-4;
+Jaguar;Mark 2;E;Winding;70's Win;;
+Lotus;Elan Sr.1;E;Winding;;;
+Lotus;Elise Type 72;D;;;;
+Lotus;Exige;C;;;;
+Lotus;Esprit '02;B;Super Car;;;
+Lotus;Esprit '77;E;70's:Super Car:Winding;Super Car Special;;
+Lotus;Europa Special;E;70's:Super Car;;;Yes
+Caterham;Superseven;A;;5-4;;
+Dome;Zero;D;70's:Super Car;3-3;;
+Bugatti;Type 59;C;Vintage;;Gathering GY-4;
+DeTomaso;Pantera GTS;D;80's:Super Car;;Gathering TT-5;
+Plymouth;Cuda;D;American:70's;;Gathering GY-5;
+Pontiac;Firebird TransAm;D;American:70's;;Gathering TS-4;
+Suzuki;Cappuccino;E;90's:Winding;;Gathering GY-2;
+Vemac;RD350;A;Super Car;;Gathering TT-5;

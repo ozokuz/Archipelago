@@ -1,0 +1,9 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "SegaGTOnline",
+  "creator": "paulit11",
+  "filler_item_name": "Filler",
+  "starting_items": [],
+  "death_link": false,
+  "starting_index": 1
+}
