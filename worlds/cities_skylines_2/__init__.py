@@ -1,11 +1,11 @@
 from BaseClasses import Item, Location, Region, Tutorial
 from Options import PerGameCommonOptions
 from rule_builder.cached_world import CachedRuleBuilderWorld
-from rule_builder.rules import Has
+from rule_builder.rules import CanReachLocation, Has
 from worlds.AutoWorld import WebWorld
 
 from .items import ITEM_CLASSIFICATIONS, ITEM_NAME_TO_ID
-from .locations import DEVELOPMENT_POINT_REQUIREMENTS, LOCATION_NAME_TO_ID
+from .locations import DEVELOPMENT_POINT_REQUIREMENTS, DEVELOPMENT_RULE_DATA, LOCATION_NAME_TO_ID
 
 
 class CitiesSkylines2WebWorld(WebWorld):
@@ -59,9 +59,15 @@ class CitiesSkylines2World(CachedRuleBuilderWorld):
 
     def set_rules(self) -> None:
         for location_name, required_points in DEVELOPMENT_POINT_REQUIREMENTS.items():
-            self.set_rule(self.get_location(location_name), Has("Development Point", count=required_points))
+            rule = Has("Development Point", count=required_points)
+            _, milestone_gate, prerequisites = DEVELOPMENT_RULE_DATA[location_name]
+            if milestone_gate:
+                rule &= CanReachLocation(milestone_gate)
+            for prerequisite in prerequisites:
+                rule &= CanReachLocation(prerequisite)
+            self.set_rule(self.get_location(location_name), rule)
 
         self.set_completion_rule(Has("Development Point", count=len(LOCATION_NAME_TO_ID)))
 
     def fill_slot_data(self) -> dict[str, object]:
-        return {"data_version": 2}
+        return {"data_version": 3}
